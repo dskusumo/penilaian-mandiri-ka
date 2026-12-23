@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Penilaian Mandiri KA (MVP)</title>
+<meta name="claude:search" content="Prototipe sistem penilaian mandiri pemanfaatan kecerdasan artifisial dengan tiga peran: Pelaku Sektor yang mengisi dan mengirim penilaian awal atau ulang beserta bukti gambar, operator yang memverifikasi dan mengelola pertanyaan tambahan, serta atasan yang mengesahkan. Berisi tenggat otomatis, rekapitulasi semester, ekspor Excel, dan daftar publik.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="extra.css">
+</head>
+<body>
+<div id="app" class="app masuk">
+  <aside class="side">
+    <div class="merek">
+      <div class="merek-nama">Penilaian Mandiri KA</div>
+      <div class="merek-ket">Prototipe MVP · pilot Komdigi</div>
+    </div>
+    <nav id="tabs" class="nav" aria-label="Menu utama"></nav>
+    <div class="side-kaki">
+      <div class="akun-kini">
+        <div id="who-nama" class="akun-nama"></div>
+        <div id="who-peran" class="akun-peran"></div>
+      </div>
+      <button id="keluar" class="tombol sekunder gelap">Keluar</button>
+      <div id="mode" class="mode"></div>
+    </div>
+  </aside>
+  <main id="main" class="isi"></main>
+</div>
+<script src="xlsx.full.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
